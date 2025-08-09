@@ -1,0 +1,25 @@
+:root{
+  --accent1: #ff6b6b;
+  --accent2: #5eead4;
+  --accent3: #7c3aed;
+}
+
+.nav-gradient{
+  background: linear-gradient(90deg, var(--accent1), var(--accent3));
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.hero{
+  background: linear-gradient(135deg, rgba(124,58,237,0.85), rgba(94,234,212,0.85));
+  padding: 80px 0;
+  border-radius: 12px;
+}
+
+.card-event{
+  border-radius: 12px;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.card-event:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
